@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-hypatia-da27596ca1-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: efficient-hypatia-da27596ca1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
